@@ -1,0 +1,28 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "69a1964f649b140a1ca2b492",
+  "description": "Searches the web for competitor content, trending subtopics, key statistics, and supporting references for the given brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "competitor_analysis": "string",
+      "trending_angles": "string",
+      "key_statistics": "string",
+      "references": "string",
+      "keyword_opportunities": "string",
+      "content_gaps": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "competitor_analysis": "Analysis of competitor content",
+      "trending_angles": "Trending subtopics and angles",
+      "key_statistics": "Relevant statistics and data points",
+      "references": "List of authoritative sources",
+      "keyword_opportunities": "Keyword opportunities found",
+      "content_gaps": "Gaps in existing content coverage"
+    }
+  }
+}

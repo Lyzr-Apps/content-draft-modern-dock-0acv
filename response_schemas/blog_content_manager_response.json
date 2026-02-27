@@ -1,0 +1,30 @@
+{
+  "agent_name": "Blog Content Manager",
+  "agent_id": "69a19661177bcf99abd09a06",
+  "description": "Coordinates research and writing sub-agents; aggregates researched insights with a polished blog draft for user review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "research_summary": "string",
+      "blog_title": "string",
+      "meta_title": "string",
+      "meta_description": "string",
+      "blog_content": "string",
+      "word_count": "string",
+      "keywords_used": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "research_summary": "Aggregated research findings",
+      "blog_title": "The final blog post title",
+      "meta_title": "SEO meta title",
+      "meta_description": "SEO meta description",
+      "blog_content": "The full blog post content with markdown formatting",
+      "word_count": "Approximate word count",
+      "keywords_used": "Keywords incorporated in the post"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "agent_name": "Social Content Agent",
+  "agent_id": "69a19688177bcf99abd09a08",
+  "description": "Repurposes approved blog content into platform-specific social posts (Twitter threads, LinkedIn posts, Instagram captions) maintaining brand tone and including relevant hashtags",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "twitter_thread": "string",
+      "linkedin_post": "string",
+      "instagram_caption": "string",
+      "hashtag_suggestions": "string",
+      "posting_strategy": "string",
+      "engagement_tips": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "twitter_thread": "Complete Twitter/X thread content",
+      "linkedin_post": "LinkedIn post content",
+      "instagram_caption": "Instagram caption with hashtags",
+      "hashtag_suggestions": "Curated hashtags for each platform",
+      "posting_strategy": "Recommended posting times and strategies",
+      "engagement_tips": "Tips for maximizing engagement on each platform"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

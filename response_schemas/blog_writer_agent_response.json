@@ -1,0 +1,28 @@
+{
+  "agent_name": "Blog Writer Agent",
+  "agent_id": "69a1965078bb4ecc77c12d69",
+  "description": "Drafts a complete, brand-voice-aligned blog post using research output, incorporating SEO keywords naturally and following tone/voice guidelines",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "blog_title": "string",
+      "meta_title": "string",
+      "meta_description": "string",
+      "blog_content": "string",
+      "word_count": "string",
+      "keywords_used": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "blog_title": "The blog post title",
+      "meta_title": "SEO meta title (60 chars max)",
+      "meta_description": "SEO meta description (155 chars max)",
+      "blog_content": "The full blog post content with markdown formatting",
+      "word_count": "Approximate word count",
+      "keywords_used": "List of keywords incorporated"
+    }
+  }
+}

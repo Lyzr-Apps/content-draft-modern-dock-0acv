@@ -1,0 +1,32 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "69a1968845fd585f880a91a9",
+  "description": "Analyzes blog draft for keyword optimization, readability score, meta title/description suggestions, internal linking opportunities, and competitor keyword gaps",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "overall_seo_score": "string",
+      "keyword_analysis": "string",
+      "readability_score": "string",
+      "meta_suggestions": "string",
+      "linking_opportunities": "string",
+      "competitor_gaps": "string",
+      "heading_structure": "string",
+      "recommendations": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "overall_seo_score": "Overall SEO score out of 100",
+      "keyword_analysis": "Keyword density and placement analysis",
+      "readability_score": "Readability assessment and score",
+      "meta_suggestions": "Meta title and description recommendations",
+      "linking_opportunities": "Internal and external linking suggestions",
+      "competitor_gaps": "Competitor keyword gap analysis",
+      "heading_structure": "Heading hierarchy assessment",
+      "recommendations": "Prioritized list of actionable recommendations"
+    }
+  }
+}

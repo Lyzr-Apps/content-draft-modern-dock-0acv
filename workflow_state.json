@@ -1,0 +1,70 @@
+{
+  "app_name": "BrandForge AI Marketing Team",
+  "agents": {
+    "research_agent": {
+      "agent_id": "69a1964f649b140a1ca2b492",
+      "name": "Research Agent",
+      "type": "sub_agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "agent_type": "json",
+      "parent_manager": "69a19661177bcf99abd09a06"
+    },
+    "blog_writer_agent": {
+      "agent_id": "69a1965078bb4ecc77c12d69",
+      "name": "Blog Writer Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "agent_type": "json",
+      "parent_manager": "69a19661177bcf99abd09a06"
+    },
+    "blog_content_manager": {
+      "agent_id": "69a19661177bcf99abd09a06",
+      "name": "Blog Content Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "agent_type": "json",
+      "managed_agents": [
+        "69a1964f649b140a1ca2b492",
+        "69a1965078bb4ecc77c12d69"
+      ]
+    },
+    "seo_analyst_agent": {
+      "agent_id": "69a1968845fd585f880a91a9",
+      "name": "SEO Analyst Agent",
+      "type": "independent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "agent_type": "json"
+    },
+    "social_content_agent": {
+      "agent_id": "69a19688177bcf99abd09a08",
+      "name": "Social Content Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "agent_type": "json"
+    },
+    "brand_graphics_agent": {
+      "agent_id": "69a19688f2417c8ef5b385ff",
+      "name": "Brand Graphics Agent",
+      "type": "independent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "agent_type": "image",
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    }
+  },
+  "response_schemas": {
+    "research_agent": "response_schemas/research_agent_response.json",
+    "blog_writer_agent": "response_schemas/blog_writer_agent_response.json",
+    "blog_content_manager": "response_schemas/blog_content_manager_response.json",
+    "seo_analyst_agent": "response_schemas/seo_analyst_agent_response.json",
+    "social_content_agent": "response_schemas/social_content_agent_response.json",
+    "brand_graphics_agent": "response_schemas/brand_graphics_agent_response.json"
+  }
+}

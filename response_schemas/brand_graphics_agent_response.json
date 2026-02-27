@@ -1,0 +1,32 @@
+{
+  "agent_name": "Brand Graphics Agent",
+  "agent_id": "69a19688f2417c8ef5b385ff",
+  "description": "Generates hero images, social media banners, and post graphics aligned with brand visual standards and content themes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "image_description": "string",
+      "design_rationale": "string",
+      "alt_text": "string",
+      "social_variants": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "image_description": "Description of the generated hero image",
+      "design_rationale": "Explanation of design choices and brand alignment",
+      "alt_text": "Accessibility alt text for the image",
+      "social_variants": "Descriptions of social media graphic variants"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
